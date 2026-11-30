@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0162-find-peak-element) |
 | [0229-majority-element-ii](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0240-search-a-2d-matrix-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0540-single-element-in-a-sorted-array) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0036-valid-sudoku) |
 | [0054-spiral-matrix](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0054-spiral-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0240-search-a-2d-matrix-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1901-find-a-peak-element-ii](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/1901-find-a-peak-element-ii) |
 | [2643-row-with-maximum-ones](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/2643-row-with-maximum-ones) |
 ## Simulation
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0229-majority-element-ii) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [1552-magnetic-force-between-two-balls](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/1552-magnetic-force-between-two-balls) |
 ## Counting
@@ -96,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0278-first-bad-version](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0374-guess-number-higher-or-lower) |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0540-single-element-in-a-sorted-array) |
@@ -169,4 +173,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0878-nth-magical-number](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0878-nth-magical-number) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 <!---LeetCode Topics End-->
