@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0018-4sum) |
 | [0088-merge-sorted-array](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0125-valid-palindrome) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0719-find-k-th-smallest-pair-distance) |
 ## Quicksort
 |  |
@@ -180,5 +181,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0125-valid-palindrome) |
 | [0709-to-lower-case](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0709-to-lower-case) |
 <!---LeetCode Topics End-->
