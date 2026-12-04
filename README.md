@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0036-valid-sudoku](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0036-valid-sudoku) |
 | [0229-majority-element-ii](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0088-merge-sorted-array) |
 | [0229-majority-element-ii](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0242-valid-anagram) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [1552-magnetic-force-between-two-balls](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/1552-magnetic-force-between-two-balls) |
@@ -182,5 +184,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0242-valid-anagram) |
 | [0709-to-lower-case](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0709-to-lower-case) |
 <!---LeetCode Topics End-->
