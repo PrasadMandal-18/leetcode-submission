@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0036-valid-sudoku) |
 | [0229-majority-element-ii](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0242-valid-anagram) |
+| [0771-jewels-and-stones](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0771-jewels-and-stones) |
 ## Sorting
 |  |
 | ------- |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0242-valid-anagram) |
 | [0392-is-subsequence](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0392-is-subsequence) |
 | [0709-to-lower-case](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0709-to-lower-case) |
+| [0771-jewels-and-stones](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0771-jewels-and-stones) |
 ## String Matching
 |  |
 | ------- |
