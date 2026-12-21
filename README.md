@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0383-ransom-note) |
+| [0567-permutation-in-string](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0567-permutation-in-string) |
 | [0771-jewels-and-stones](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0771-jewels-and-stones) |
 ## Sorting
 |  |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0151-reverse-words-in-a-string) |
 | [0392-is-subsequence](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0567-permutation-in-string) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0719-find-k-th-smallest-pair-distance) |
 ## Quicksort
 |  |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0383-ransom-note](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0392-is-subsequence) |
 | [0443-string-compression](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0567-permutation-in-string) |
 | [0709-to-lower-case](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0709-to-lower-case) |
 | [0771-jewels-and-stones](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0771-jewels-and-stones) |
 ## String Matching
@@ -229,4 +232,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0014-longest-common-prefix) |
+## Sliding Window
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
