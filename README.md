@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0242-valid-anagram) |
 | [0383-ransom-note](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0383-ransom-note) |
 | [0392-is-subsequence](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0392-is-subsequence) |
+| [0394-decode-string](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0394-decode-string) |
 | [0443-string-compression](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0443-string-compression) |
 | [0567-permutation-in-string](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0567-permutation-in-string) |
 | [0709-to-lower-case](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0709-to-lower-case) |
@@ -239,4 +240,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0076-minimum-window-substring](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0076-minimum-window-substring) |
 | [0567-permutation-in-string](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0567-permutation-in-string) |
+## Stack
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0394-decode-string) |
+## Recursion
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/PrasadMandal-18/leetcode-submission/tree/master/0394-decode-string) |
 <!---LeetCode Topics End-->
